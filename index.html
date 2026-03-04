@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Norte BA — Odontología Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+
+  <header class="topbar container">
+    <a class="brand" href="#">Dental.Norte</a>
+    <nav>
+      <a href="#agenda">Agenda</a>
+      <a href="#turnos">Turnos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#turnos" class="btn btn-mint">Reservar</a>
+    </nav>
+  </header>
+
+  <main class="container page">
+    <section class="hero-grid" id="hero">
+      <h1>Sonreí.
+        <br/>Diferenciate.
+        <br/>Crecé.
+      </h1>
+      <a href="#turnos" class="btn btn-dark hero-cta">Quiero turno →</a>
+    </section>
+
+    <section class="visual-card" aria-label="Consultorio odontológico">
+      <div class="visual-overlay"></div>
+    </section>
+
+    <section class="partners" id="servicios">
+      <span>Implantes</span>
+      <span>Ortodoncia</span>
+      <span>Estética</span>
+      <span>Blanqueamiento</span>
+      <span>Guardia</span>
+    </section>
+
+    <section class="content-grid" id="agenda">
+      <div>
+        <p class="kicker">Atención odontológica en Buenos Aires</p>
+        <p class="intro-copy">Atendemos en Recoleta, Palermo y Belgrano. Agenda en tiempo real, validación de turnos y confirmación por WhatsApp en minutos.</p>
+
+        <div class="service-list">
+          <p class="muted">Servicios principales</p>
+          <h3>Diagnóstico</h3>
+          <h3>Implantes</h3>
+          <h3>Ortodoncia</h3>
+        </div>
+      </div>
+
+      <aside class="agenda-card">
+        <h4>Agenda disponible</h4>
+        <div id="agendaSlots" class="slots"></div>
+      </aside>
+    </section>
+
+    <section id="turnos" class="turnos-card">
+      <h2>Confirmar turno</h2>
+      <p class="turnos-meta">Confirmación por WhatsApp · sin prepagos online</p>
+      <form id="turnoForm" class="form" novalidate>
+        <input name="nombre" placeholder="Nombre" required />
+        <input name="telefono" placeholder="WhatsApp (11XXXXXXXX)" required />
+        <select name="sede" required>
+          <option value="">Sede</option>
+          <option>Recoleta</option>
+          <option>Palermo</option>
+          <option>Belgrano</option>
+        </select>
+        <select name="servicio" required>
+          <option value="">Tratamiento</option>
+          <option>Consulta</option>
+          <option>Implantes</option>
+          <option>Ortodoncia</option>
+          <option>Estética</option>
+        </select>
+        <select name="slot" id="slotSelect" required>
+          <option value="">Horario</option>
+        </select>
+        <button class="btn btn-dark" type="submit">Confirmar turno</button>
+        <p id="formMsg" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
