@@ -104,3 +104,4 @@ input:focus,select:focus{outline:none;border-color:#9ca3af;box-shadow:0 0 0 3px 
   .content-grid,.form{grid-template-columns:1fr}
   .form .btn,.msg{grid-column:span 1}
 }
+@media (max-width:640px){input,select{font-size:16px}}
