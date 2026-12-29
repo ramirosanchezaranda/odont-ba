@@ -55,8 +55,7 @@ form?.addEventListener('submit', (e) => {
   if (!validPhone(telefono)) return setMsg('WhatsApp inválido (11XXXXXXXX).', false);
   if (!sede || !servicio || !slot) return setMsg('Completá sede, tratamiento y horario.', false);
 
-  setMsg(`✅ Turno pre-validado para ${nombre}. Confirmación por WhatsApp en minutos.`, true);
-  form.reset();
+  setMsg('Tus datos están bien, pero la reserva todavía no está conectada: no se envió nada.', false);
 });
 
 function setMsg(text, ok) {
